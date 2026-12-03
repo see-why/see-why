@@ -18,7 +18,7 @@ I love working on:
 I run [BitByAndy](https://www.bitbyandy.com), a one-person software studio. Lately:
 
 - **Doc Hub** — secure document marketplace (Rails 8 + React) with Stripe payments and watermarked downloads.
-- **Baby Shower Feud** — a party game shipped as a web, Android and iOS app from one codebase. [Play it live](https://baby-shower-feud.vercel.app).
+- **Baby Shower Feud** — a party game shipped as a web, Android and iOS app from one codebase. [Play it live](https://babyshowerfeud.app).
 - [**Shift Case**](https://github.com/BitByAndy/shift_case) — a VS Code extension that toggles selected text (or the word at the cursor) between upper and lower case. [Install from the Marketplace](https://marketplace.visualstudio.com/items?itemName=bitbyandy.shift-case).
 
 Some of these are in private repositories; more on [bitbyandy.com](https://www.bitbyandy.com).
