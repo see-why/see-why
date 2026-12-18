@@ -28,7 +28,6 @@ Some of these are in private repositories; more on [bitbyandy.com](https://www.b
 
 - [🤖 ActiveRecordLite](https://github.com/see-why/ActiveRecordLite) — A Lightweight ORM inspired by ActiveRecord, built from scratch in Ruby.
 - [🤖 RspecLite](https://github.com/see-why/rspec-lite.git) — A Lightweight Test Framework inspired by RSpec, built from scratch in Ruby.
-- [🧭 Maze Solver in Python](https://github.com/see-why/Maze-Runner) — Classic pathfinding and maze algorithms.
 - [Caching Proxy Server](https://github.com/see-why/caching-proxy) - A CLI tool which forwards requests to a server and caches the responses for future requests.
 
 ---
