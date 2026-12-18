@@ -3,7 +3,7 @@
 [Microsoft Learn Profile!](https://learn.microsoft.com/en-us/users/ositaiyadi-1761/transcript/7xpr2ijzlxq9jyn?wt.mc_id=certnurture_eml14_email_wwl&source=docs)
 
 Welcome to my GitHub!
-I'm a software engineer who cares about clean code, thoughtful system design, and solutions that scale. At Scribd, I design systems and write algorithms for Identity, helping keep the experience smooth for over 1,000,000,000 users.
+I'm a software engineer who cares about clean code, thoughtful system design, and solutions that scale. At Scribd, I design systems and write algorithms for Identity, helping keep the experience smooth for over **1,000,000,000 users**.
 
 I love working on:  
 - ⚡️ High-performance backend systems  
