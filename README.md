@@ -2,8 +2,8 @@
 
 [Microsoft Learn Profile!](https://learn.microsoft.com/en-us/users/ositaiyadi-1761/transcript/7xpr2ijzlxq9jyn?wt.mc_id=certnurture_eml14_email_wwl&source=docs)
 
-Welcome to my GitHub!  
-I'm a software engineer passionate about writing clean code, designing systems, and architecting solutions that scale.
+Welcome to my GitHub!
+I'm a software engineer who cares about clean code, thoughtful system design, and solutions that scale. At Scribd, I design systems and write algorithms for Identity, helping keep the experience smooth for over 1,000,000 users.
 
 I love working on:  
 - ⚡️ High-performance backend systems  
@@ -17,7 +17,6 @@ I love working on:
 
 I run [BitByAndy](https://www.bitbyandy.com), a one-person software studio. Lately:
 
-- **Doc Hub** — secure document marketplace (Rails 8 + React) with Stripe payments and watermarked downloads.
 - **Baby Shower Feud** — a party game shipped as a web, Android and iOS app from one codebase. [Play it live](https://babyshowerfeud.app).
 - [**Shift Case**](https://github.com/BitByAndy/shift_case) — a VS Code extension that toggles selected text (or the word at the cursor) between upper and lower case. [Install from the Marketplace](https://marketplace.visualstudio.com/items?itemName=bitbyandy.shift-case).
 
@@ -29,12 +28,8 @@ Some of these are in private repositories; more on [bitbyandy.com](https://www.b
 
 - [🤖 ActiveRecordLite](https://github.com/see-why/ActiveRecordLite) — A Lightweight ORM inspired by ActiveRecord, built from scratch in Ruby.
 - [🤖 RspecLite](https://github.com/see-why/rspec-lite.git) — A Lightweight Test Framework inspired by RSpec, built from scratch in Ruby.
-- [🤖 Andi AI](https://github.com/see-why/andi) — An AI assistant that fixes code issues and extends functionality intelligently.
-- [🔐 JWT Token Utilities](https://github.com/see-why/chill_jwt) — Robust utilities for working with JWT tokens.
-- [📡 UDP Packet Parser](https://github.com/see-why/chill_network_stack) — A CLI tool that parses, analyses, and responds to UDP packets in Ruby.
 - [🧭 Maze Solver in Python](https://github.com/see-why/Maze-Runner) — Classic pathfinding and maze algorithms.
 - [Caching Proxy Server](https://github.com/see-why/caching-proxy) - A CLI tool which forwards requests to a server and caches the responses for future requests.
-- [Gator](https://github.com/see-why/gator) - An RSS Feed aggregator.
 
 ---
 
@@ -60,19 +55,6 @@ Some of these are in private repositories; more on [bitbyandy.com](https://www.b
 ![Profile views](https://hits.sh/github.com/see-why.svg?label=Profile%20views&color=blueviolet)
 
 ---
-
-## Projects in Progress
-
-🔭 I’m currently working on ...
-
-| Project | Status | Description |
-|---------|--------|-------------|
-| [Priority Talent](https://www.prioritytalent.co) | ![Ongoing](https://img.shields.io/badge/status-ongoing-blue) | Recruiting platform: recruiter workspace, candidate portal, inbox, referrals. |
-| [BananaReel](https://bananareel.ng) | ![Ongoing](https://img.shields.io/badge/status-ongoing-blue) | Nollywood review aggregator with critic and fan scores. |
-| Doc Hub | ![Exploring](https://img.shields.io/badge/status-exploring-lightgrey) | A web application to upload and sell documents and templates. |
-| Redis | ![Ongoing](https://img.shields.io/badge/status-ongoing-blue) | Exploring Redis data structures, advanced use cases, and pub/sub. |
-| WhatsApp Catering App | ![Exploring](https://img.shields.io/badge/status-exploring-lightgrey) | Chat-based frontend interface for ordering food via WhatsApp. |
-| Euler Project | ![Ongoing](https://img.shields.io/badge/status-ongoing-green) | Solving Project Euler problems to sharpen algorithmic thinking. |
 
 ## 🤝 Let's connect!
 
